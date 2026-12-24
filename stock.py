@@ -1,9 +1,10 @@
 """Stock reorder calculator. Quantities are whole units."""
+import math
 
 
 def units_needed(daily_demand: float, days: int) -> int:
     """Units needed to cover `days` of demand; a partial unit always rounds up."""
-    return int(daily_demand * days)
+    return math.ceil(daily_demand * days)
 
 
 DEFAULT_SAFETY_DAYS = 2
