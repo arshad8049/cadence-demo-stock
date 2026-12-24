@@ -1,7 +1,7 @@
 [project]
 name = "stock-py-demo"
 version = "1.0.0"
-description = "Tiny stock reorder calculator used as the Quarterback Cadence second-stack demo (KAN-131)."
+description = "Tiny stock reorder calculator used as the Quarterback Cadence second-stack demo."
 requires-python = ">=3.10"
 
 [tool.pytest.ini_options]

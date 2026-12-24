@@ -9,7 +9,7 @@ Add safety stock without changing unit rounding
 
 ## Repository
 
-`<owner>/stock-py-demo` (the public demo repo, once the owner publishes it; not published yet)
+`arshad8049/cadence-demo-stock`
 
 ## Description (the original request)
 
